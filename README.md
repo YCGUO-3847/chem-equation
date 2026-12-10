@@ -1,5 +1,9 @@
 # 化学方程式（ChemEquation）
 
+[![build](https://github.com/YCGUO-3847/chem-equation/actions/workflows/build.yml/badge.svg)](https://github.com/YCGUO-3847/chem-equation/actions/workflows/build.yml)
+[![release](https://img.shields.io/github/v/release/YCGUO-3847/chem-equation)](https://github.com/YCGUO-3847/chem-equation/releases/latest)
+[![license](https://img.shields.io/github/license/YCGUO-3847/chem-equation)](LICENSE)
+
 一个用于练习和检查化学方程式配平的 Windows 桌面小工具。
 
 桌面上常驻一个紫色「化」字小方块，点开就是方程式编辑面板：在括号里填系数、横线上写化学式，
@@ -28,7 +32,8 @@
 
 需要 Windows 10 1803 及以上、x64。
 
-- **免安装**：从 [Releases](../../releases) 下载压缩包，解压后双击 `ChemEquation.exe`。
+- **免安装**：从 [Releases](https://github.com/YCGUO-3847/chem-equation/releases/latest) 下载
+  `chem-equation-win-x64-v*.zip`（自包含版本，**不需要装 .NET**），解压后双击 `ChemEquation.exe`。
   压缩包内的原生库（`libSkiaSharp.dll` 等）必须与 exe 放在一起。
 - **自行编译**：见下方「构建」。
 
