@@ -1,0 +1,19 @@
+# 构建产物
+bin/
+obj/
+publish/
+publish-selfcontained/
+out/
+
+# 运行期配置（小窗位置等，属于本机状态）
+config/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# 系统
+Thumbs.db
+.DS_Store
