@@ -13,7 +13,7 @@
     <Version>1.0.0</Version>
     <Product>化学方程式</Product>
     <Description>化学方程式练习工具：配平校验、书写顺序检查、常用化合价与元素周期表</Description>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
   </PropertyGroup>
 
   <ItemGroup>

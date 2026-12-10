@@ -6,6 +6,10 @@
 
 一个用于练习和检查化学方程式配平的 Windows 桌面小工具。
 
+> **本程序是 ClassIsland 插件「化学方程式」的独立软件版**，不依赖 ClassIsland 即可单独运行。
+> 插件版仓库（作为 ClassIsland 插件安装使用）：
+> <https://github.com/YCGUO-3847/classisland-chemequation>
+
 桌面上常驻一个紫色「化」字小方块，点开就是方程式编辑面板：在括号里填系数、横线上写化学式，
 点一下就能检查这条方程式是否「化学式写对了、原子配平了」。
 
@@ -94,4 +98,16 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 
 ## 许可证
 
-[MIT](LICENSE)
+[GNU General Public License v3.0](LICENSE)
+
+本程序以 GPL-3.0 发布。如果你修改并分发本程序，需要同样以 GPL-3.0 开放源代码。
+
+## 与插件版的关系
+
+本仓库是 **独立软件版**：自带窗口与应用入口，双击即用，不依赖 ClassIsland。
+
+插件版仓库 <https://github.com/YCGUO-3847/classisland-chemequation> 是同一套化学逻辑与界面的
+ClassIsland 插件封装，安装到 ClassIsland 后以桌面小窗 + 主界面组件的形式使用。
+
+两者共享以下实现：化学式解析、书写顺序校验、配平校验、气体/沉淀标记校验、小键盘、
+化合价表与元素周期表。
