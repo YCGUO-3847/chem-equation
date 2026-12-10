@@ -4,7 +4,7 @@
 [![release](https://img.shields.io/github/v/release/YCGUO-3847/chem-equation)](https://github.com/YCGUO-3847/chem-equation/releases/latest)
 [![license](https://img.shields.io/github/license/YCGUO-3847/chem-equation)](LICENSE)
 
-一个用于练习和检查化学方程式配平的 Windows 桌面小工具。
+用ds写的一个用于练习和检查化学方程式配平的 Windows 桌面小工具。
 
 > **本程序是 ClassIsland 插件「化学方程式」的独立软件版**，不依赖 ClassIsland 即可单独运行。
 > 插件版仓库（作为 ClassIsland 插件安装使用）：
